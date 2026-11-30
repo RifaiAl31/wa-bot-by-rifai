@@ -1,0 +1,2 @@
+// fitur tambahan LUXURY (anime/nekopoi)
+module.exports = require('../../lib/adapter/e9.js').plugin("anime/nekopoi", {"command":["nekopoi"],"category":"anime","desc":"Fitur <kata kunci | latest | url | dl url>","usage":".nekopoi"})

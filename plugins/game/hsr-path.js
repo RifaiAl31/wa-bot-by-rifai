@@ -1,0 +1,2 @@
+// fitur tambahan LUXURY (honkai-starrail/hsr-path)
+module.exports = require('../../lib/adapter/e9.js').plugin("honkai-starrail/hsr-path", {"command":["hsr-path"],"category":"game","desc":"Fitur hsr-path","usage":".hsr-path"})

@@ -1,0 +1,2 @@
+// fitur tambahan LUXURY (dam/dam-top10)
+module.exports = require('../../lib/adapter/e9.js').plugin("dam/dam-top10", {"command":["dam-top10"],"category":"game","desc":"Top 10 pemain","usage":".dam-top10","group":true})

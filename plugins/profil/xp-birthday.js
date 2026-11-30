@@ -1,0 +1,2 @@
+// fitur tambahan LUXURY (user/xp-birthday)
+module.exports = require('../../lib/adapter/e9.js').plugin("user/xp-birthday", {"command":["xp-birthday"],"category":"profil","desc":"Fitur xp-birthday","usage":".xp-birthday"})

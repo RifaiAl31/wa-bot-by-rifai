@@ -1,0 +1,15 @@
+# Runtime / sesi / data lokal — jangan pernah di-commit
+node_modules/
+session/
+data/
+database/
+logs/
+media/
+temp/
+tmp/
+store/
+.refactor-removed/
+.env
+.npmrc
+survival_user.json
+*.log

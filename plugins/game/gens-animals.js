@@ -1,0 +1,2 @@
+// fitur tambahan LUXURY (genshin/gens-animals)
+module.exports = require('../../lib/adapter/e9.js').plugin("genshin/gens-animals", {"command":["gens-animals"],"category":"game","desc":"Fitur gens-animals","usage":".gens-animals"})

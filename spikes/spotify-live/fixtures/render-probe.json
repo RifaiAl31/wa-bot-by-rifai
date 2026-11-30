@@ -1,0 +1,75 @@
+[
+  {
+    "scenario": "tanpa sendPrompt",
+    "capabilities": {
+      "sendPrompt": "undefined",
+      "clipboard": false,
+      "share": "undefined",
+      "WebSocket": "function",
+      "audioElement": true,
+      "nativeAudioPlay": "jsdom stub (bukan nyata)"
+    },
+    "spotifyLogo": true,
+    "luxuryMusic": true,
+    "liveBadge": true,
+    "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2e/9",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "progressExists": true,
+    "controls": [
+      "play",
+      "next",
+      "prev"
+    ],
+    "afterPlay": {
+      "playLabel": "❚❚",
+      "playCalls": 1
+    },
+    "progressWidth": "25%",
+    "currentTimeLabel": "0:50",
+    "afterPause": {
+      "playLabel": "▶",
+      "pauseCalls": 1
+    },
+    "buttonCommands": [],
+    "fallbackHint": "prev ditekan"
+  },
+  {
+    "scenario": "dengan sendPrompt",
+    "capabilities": {
+      "sendPrompt": "function",
+      "clipboard": false,
+      "share": "undefined",
+      "WebSocket": "function",
+      "audioElement": true,
+      "nativeAudioPlay": "jsdom stub (bukan nyata)"
+    },
+    "spotifyLogo": true,
+    "luxuryMusic": true,
+    "liveBadge": true,
+    "coverSrc": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2e/9",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "progressExists": true,
+    "controls": [
+      "play",
+      "next",
+      "prev"
+    ],
+    "afterPlay": {
+      "playLabel": "❚❚",
+      "playCalls": 1
+    },
+    "progressWidth": "25%",
+    "currentTimeLabel": "0:50",
+    "afterPause": {
+      "playLabel": "▶",
+      "pauseCalls": 1
+    },
+    "buttonCommands": [
+      ".spotifylive next",
+      ".spotifylive prev"
+    ],
+    "fallbackHint": "prev ditekan"
+  }
+]
